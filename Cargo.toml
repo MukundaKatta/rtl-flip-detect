@@ -1,0 +1,15 @@
+[package]
+name = "rtl-flip-detect"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "Detect right-to-left override (U+202E) and other bidi-control characters that flip rendering of strings. Used in filename-spoof and prompt-injection attacks. Zero deps."
+authors = ["Mukunda Rao Katta <mukunda.vjcs6@gmail.com>"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/MukundaKatta/rtl-flip-detect"
+homepage = "https://github.com/MukundaKatta/rtl-flip-detect"
+documentation = "https://docs.rs/rtl-flip-detect"
+readme = "README.md"
+keywords = ["unicode", "bidi", "rtl", "security", "spoof"]
+categories = ["text-processing"]
+exclude = [".github/*", "target/*"]
